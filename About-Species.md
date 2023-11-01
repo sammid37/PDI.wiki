@@ -1,6 +1,6 @@
 # About Species
 
-# Calendula officinalis🏵️
+# 🌼 Calendula officinalis
 A calêndula (Calendula officinalis) é uma planta anual de flor amarela ou laranja da família Asteraceae. Nativa da Europa e do Mediterrâneo, a calêndula é cultivada em muitas partes do mundo como planta ornamental e medicinal. A calêndula tem sido usada desde a antiguidade para tratar problemas de pele, inflamações, feridas e infecções.
 
 ## 🍳 Uso gastronômico
