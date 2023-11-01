@@ -3,7 +3,7 @@
 # Calendula officinalis🏵️
 A calêndula (Calendula officinalis) é uma planta anual de flor amarela ou laranja da família Asteraceae. Nativa da Europa e do Mediterrâneo, a calêndula é cultivada em muitas partes do mundo como planta ornamental e medicinal. A calêndula tem sido usada desde a antiguidade para tratar problemas de pele, inflamações, feridas e infecções.
 
-##🍳 Uso gastronômico
+## 🍳 Uso gastronômico
 > As pétalas da calêndula são comestíveis e podem ser usadas para decorar saladas, bolos e sopas. Elas têm um sabor levemente amargo e picante, e podem substituir o açafrão na culinária. As pétalas também podem ser usadas para fazer chá, geleia, vinagre e manteiga.
 
 > As folhas da calêndula também são comestíveis, mas são mais amargas que as pétalas. Elas podem ser usadas em saladas ou cozidas como espinafre.
