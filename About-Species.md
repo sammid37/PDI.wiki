@@ -1,6 +1,39 @@
 # About Species
 
-# Calendula
+#Calendula officinalis🏵️
+A calêndula (Calendula officinalis) é uma planta anual de flor amarela ou laranja da família Asteraceae. Nativa da Europa e do Mediterrâneo, a calêndula é cultivada em muitas partes do mundo como planta ornamental e medicinal. A calêndula tem sido usada desde a antiguidade para tratar problemas de pele, inflamações, feridas e infecções.
+
+##🍳 Uso gastronômico
+> As pétalas da calêndula são comestíveis e podem ser usadas para decorar saladas, bolos e sopas. Elas têm um sabor levemente amargo e picante, e podem substituir o açafrão na culinária. As pétalas também podem ser usadas para fazer chá, geleia, vinagre e manteiga.
+
+> As folhas da calêndula também são comestíveis, mas são mais amargas que as pétalas. Elas podem ser usadas em saladas ou cozidas como espinafre.
+
+> A calêndula é rica em carotenoides, flavonoides, vitamina C e outros antioxidantes, que podem trazer benefícios para a saúde.
+
+##💊 Uso medicinal
+A calêndula é uma das plantas medicinais mais populares e versáteis. Ela tem propriedades anti-inflamatórias, antibacterianas, antifúngicas, cicatrizantes, imunomoduladoras, hepatoprotetoras e analgésicas. A calêndula pode ser usada para tratar diversos problemas de saúde, como:
+
+> Problemas de pele: a calêndula pode aliviar irritações, queimaduras, eczemas, acne, dermatites, psoríase, picadas de insetos e feridas infectadas. Ela também pode estimular a regeneração da pele e prevenir cicatrizes.
+> Inflamações das mucosas: a calêndula pode reduzir inflamações na boca, garganta, estômago e intestino. Ela pode ajudar a tratar aftas, gengivites, faringites, gastrites, úlceras e colites.
+> Infecções: a calêndula pode combater bactérias, fungos e parasitas que causam infecções na pele, nas vias respiratórias, no trato urinário e no sistema digestivo. Ela pode ajudar a tratar impetigo, candidíase, bronquite, cistite e verminoses.
+> Dores: a calêndula pode aliviar dores musculares, articulares, menstruais e de cabeça. Ela também pode reduzir espasmos e cólicas.
+> Problemas circulatórios: a calêndula pode melhorar a circulação sanguínea e prevenir varizes e hemorroidas.
+> Problemas hepáticos: a calêndula pode proteger o fígado contra danos causados por medicamentos ou toxinas. Ela também pode estimular a produção de bile e facilitar a digestão de gorduras.
+> Problemas imunológicos: a calêndula pode fortalecer o sistema imune e aumentar a resistência contra infecções. Ela também pode ter um efeito anticancerígeno em alguns casos¹².
+
+A calêndula pode ser usada na forma de chá, tintura, extrato, óleo, pomada ou creme. A dose recomendada varia de acordo com o problema a ser tratado e a forma de uso. É importante consultar um médico ou um fitoterapeuta antes de usar a calêndula para fins medicinais.
+
+##🔍 Outras informações
+A calêndula também é conhecida como bem-me-quer-mal-me-quer, maravilha, margarida-dourada ou verrucária. O nome científico da planta vem do latim calendae, que significa "primeiro dia do mês", pois ela floresce quase o ano todo.
+
+A calêndula tem uma altura de cerca de 30 a 60 centímetros e um caule ereto e ramificado. Suas folhas são oblongas, verdes e pubescentes. Suas flores são grandes, solitárias e de cores variadas, que vão do amarelo ao laranja. Elas se abrem pela manhã e se fecham à noite.
+
+A calêndula é uma planta que se adapta bem a diversos tipos de solo e clima, mas prefere locais ensolarados e bem drenados. Ela pode ser cultivada em vasos, jardins ou hortas, e precisa ser regada regularmente. Ela pode ser propagada por sementes ou por estaquia.
+
+#Referências
+1. Calêndula: para que serve e como usar - Tua Saúde. Disponível em: https://www.tuasaude.com/calendula/.
+
+2. Tudo Sobre a Calêndula: Características, Nome Cientifico e Fotos.Disponível em: https://www.mundoecologia.com.br/plantas/tudo-sobre-a-calendula-caracteristicas-nome-cientifico-e-fotos/.
 
 ***
 
