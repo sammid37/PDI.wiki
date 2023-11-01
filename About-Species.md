@@ -19,7 +19,7 @@ A calêndula é uma das plantas medicinais mais populares e versáteis. Ela tem 
 > Dores: a calêndula pode aliviar dores musculares, articulares, menstruais e de cabeça. Ela também pode reduzir espasmos e cólicas.
 > Problemas circulatórios: a calêndula pode melhorar a circulação sanguínea e prevenir varizes e hemorroidas.
 > Problemas hepáticos: a calêndula pode proteger o fígado contra danos causados por medicamentos ou toxinas. Ela também pode estimular a produção de bile e facilitar a digestão de gorduras.
-> Problemas imunológicos: a calêndula pode fortalecer o sistema imune e aumentar a resistência contra infecções. Ela também pode ter um efeito anticancerígeno em alguns casos¹².
+> Problemas imunológicos: a calêndula pode fortalecer o sistema imune e aumentar a resistência contra infecções. Ela também pode ter um efeito anticancerígeno em alguns casos.
 
 A calêndula pode ser usada na forma de chá, tintura, extrato, óleo, pomada ou creme. A dose recomendada varia de acordo com o problema a ser tratado e a forma de uso. É importante consultar um médico ou um fitoterapeuta antes de usar a calêndula para fins medicinais.
 
