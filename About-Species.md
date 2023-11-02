@@ -88,7 +88,7 @@ Suas folhas lobadas e dentadas, na chicória selvagem, semelhantes em aparência
 ***
 
 # Dandelion
-![image](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.significados.com.br%2Fflor-dente-de-leao%2F&psig=AOvVaw2THvE3Wg4gumUUZGgvV4bL&ust=1698977306793000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCLDwv-idpIIDFQAAAAAdAAAAABAJ)
+![image](https://static.significados.com.br/foto/flore-dente-de-leao.jpg)
 
 O dente-de-leão (Taraxacum officinale) é uma planta herbácea perene que é comumente encontrada em todo o mundo. Ela é conhecida por suas flores amarelas brilhantes e suas folhas dentadas que se assemelham a presas de leão, o que deu origem ao seu nome popular. As flores do dente-de-leão são compostas por numerosos pequenos floretes em forma de disco e crescem em hastes longas.
 
