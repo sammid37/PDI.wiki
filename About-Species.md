@@ -88,6 +88,31 @@ Suas folhas lobadas e dentadas, na chicória selvagem, semelhantes em aparência
 ***
 
 # Dandelion
+![image](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.significados.com.br%2Fflor-dente-de-leao%2F&psig=AOvVaw2THvE3Wg4gumUUZGgvV4bL&ust=1698977306793000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCLDwv-idpIIDFQAAAAAdAAAAABAJ)
+
+O dente-de-leão (Taraxacum officinale) é uma planta herbácea perene que é comumente encontrada em todo o mundo. Ela é conhecida por suas flores amarelas brilhantes e suas folhas dentadas que se assemelham a presas de leão, o que deu origem ao seu nome popular. As flores do dente-de-leão são compostas por numerosos pequenos floretes em forma de disco e crescem em hastes longas.
+
+## 🍳 Uso gastronômico
+
+O dente-de-leão, é uma planta comestível que pode ser consumida de várias maneiras. As folhas podem ser consumidas cruas em saladas ou cozidas como verduras. As raízes podem ser torradas e moídas para fazer um substituto do café. Além disso, as flores podem ser usadas para fazer chá ou vinho, e as sementes podem ser torradas e consumidas como um lanche crocante.
+
+Importante também salientar que o dente-de-leão pode ter efeitos colaterais, como dores de estômago e diarreia em algumas pessoas. Além disso, ele tem o potencial de diminuir os níveis de açúcar no sangue e interagir com medicamentos para diabetes. Como atua como um colagogo, pode aumentar o fluxo da bile, por isso não é recomendado para pessoas com obstrução dos ductos biliares e outras doenças biliares.
+
+## 💊 Uso medicial
+
+O dente-de-leão possui diversos benefícios para a saúde. Ele pode proteger o fígado, prevenir doenças cardíacas, estimular a perda de peso, ajudar a controlar a diabetes e favorecer a saúde gastrointestinal. Além disso, é rico em vitaminas, inulina, fitoesterois, aminoácidos e minerais. A planta inteira é usada como diurético, laxativo e para facilitar a digestão e estimular o apetite. Também pode ser usado em casos de obstipação. Além disso, contribui para aumentar a produção de bílis por isso é adequado para os problemas de fígado e vesícula biliar.
+
+## 🔍 Outras informações
+
+O dente-de-leão pode ser encontrada em regiões temperadas e cresce em relvados, nas margens das estradas e de cursos de água e em outras áreas com solos úmidos. É frequentemente considerada uma erva daninha, especialmente em relvados. A planta cresce a partir de uma raiz primária não ramificada e produz um ou mais de dez caules com tipicamente 5-40 centímetros de altura mas às vezes até 70 centímetros de altura.
+
+## Referências
+
+Medicina Naturale: https://www.medicinanatural.com.br/sp-taraxacum-officinale/
+
+Tua saúde: https://www.tuasaude.com/dente-de-leao/
+
+Oficina das Ervas: https://www.oficinadeervas.com.br/dente-de-leao-taraxacum-officinalis
 
 ***
 
